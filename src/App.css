@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+}
+
+.app-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+}
+
+.card {
+  background-color: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+h2 {
+  color: #2563eb;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  margin: 8px 0;
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 8px 5px 8px 0;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+.remove-btn {
+  background-color: #dc2626;
+  margin-left: 10px;
+}
+
+.remove-btn:hover {
+  background-color: #b91c1c;
+}
+
+li {
+  margin: 10px 0;
+}
+
+.count-value {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+}
